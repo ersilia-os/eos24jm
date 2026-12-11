@@ -29,7 +29,7 @@ Last packaged on 2025-10-16.
 Below are the **Output Columns** of the model:
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| class | integer | low | Class 1: active(QIM < 1uM) - Class 2: moderately active (1 < QIM < 20uM) - Class 3: inactive (QIM > 20uM) |
+| class | integer | low | Activity class from 1 to 3 where a lower class is more active: 1 active (QIM < 1 uM) - 2 moderately active (1 to 20 uM) - 3 inactive (QIM > 20 uM) |
 
 
 ### Source and Deployment
